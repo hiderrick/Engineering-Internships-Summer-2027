@@ -3,10 +3,16 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-01 05:16 UTC — 716 active postings, 5 new this run._
+_Last updated: 2026-12-02 12:45 UTC — 722 active postings, 6 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| Tesla | Test Engineer Intern - Vehicle Engineering | Palo Alto, CA; Fremont, CA; California | [Apply](https://www.tesla.com/careers/search/job/291555) | 2026-12-02 |
+| Tesla | Manufacturing Test Engineering Intern | Houston, TX; Fremont, CA; Reno, NV | [Apply](https://www.tesla.com/careers/search/job/291709) | 2026-12-01 |
+| Sanofi | Manufacturing Science and Technology Intern | Swiftwater, PA | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1) | 2026-12-01 |
+| NCR Atleos | Robotics & Automation Intern | Dundee, UK | [Apply](https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213) | 2026-12-01 |
+| Formlabs | Business Systems Engineer Intern | Somerville, MA | [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) | 2026-12-01 |
+| Curtiss-Wright | Systems Engineer Intern | Idaho Falls, ID | [Apply](https://curtisswright.wd1.myworkdayjobs.com/cw_external_career_site/job/US-ID-Idaho-Falls-Nuclear/Systems-Engineering-Intern_JR14355) | 2026-12-01 |
 | Toyota Research Institute | Robotics Intern - Mobile Manipulation | Los Altos, CA | [Apply](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply) | 2026-11-30 |
 | Texas Instruments | Systems Engineer Intern - Edge AI | Dallas, TX | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332) | 2026-11-30 |
 | Rockwell Automation | Hardware Engineer Intern - Power Motion | Mequon, WI; Eden Prairie, MN | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/PMB-Hardware-Engineering-Intern_R26-8346-1) | 2026-11-30 |

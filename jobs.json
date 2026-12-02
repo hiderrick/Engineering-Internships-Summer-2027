@@ -1,5 +1,71 @@
 [
  {
+  "id": "simplify:48955f63-88cd-42c8-919b-0dbd3f1cd65e",
+  "source": "simplify",
+  "company": "Tesla",
+  "title": "Test Engineer Intern - Vehicle Engineering",
+  "location": "Palo Alto, CA; Fremont, CA; California",
+  "url": "https://www.tesla.com/careers/search/job/291555",
+  "date_posted": "2026-12-02",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "simplify:472c54f8-bce0-4d4c-88dd-a942811a9e72",
+  "source": "simplify",
+  "company": "Tesla",
+  "title": "Manufacturing Test Engineering Intern",
+  "location": "Houston, TX; Fremont, CA; Reno, NV",
+  "url": "https://www.tesla.com/careers/search/job/291709",
+  "date_posted": "2026-12-01",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "simplify:1189553f-8816-4c38-b8d2-37784403bb8f",
+  "source": "simplify",
+  "company": "Sanofi",
+  "title": "Manufacturing Science and Technology Intern",
+  "location": "Swiftwater, PA",
+  "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
+  "date_posted": "2026-12-01",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "simplify:5c0ca6e7-2d0d-47b7-8a9f-a63ee891f860",
+  "source": "simplify",
+  "company": "NCR Atleos",
+  "title": "Robotics & Automation Intern",
+  "location": "Dundee, UK",
+  "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213",
+  "date_posted": "2026-12-01",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "simplify:39b04071-0055-4db5-ae9e-f51523d71293",
+  "source": "simplify",
+  "company": "Formlabs",
+  "title": "Business Systems Engineer Intern",
+  "location": "Somerville, MA",
+  "url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
+  "date_posted": "2026-12-01",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-02"
+ },
+ {
+  "id": "simplify:3c0e61c1-2c7c-41db-a784-8a77355cd495",
+  "source": "simplify",
+  "company": "Curtiss-Wright",
+  "title": "Systems Engineer Intern",
+  "location": "Idaho Falls, ID",
+  "url": "https://curtisswright.wd1.myworkdayjobs.com/cw_external_career_site/job/US-ID-Idaho-Falls-Nuclear/Systems-Engineering-Intern_JR14355",
+  "date_posted": "2026-12-01",
+  "term": "N/A",
+  "first_seen": "2026-12-02"
+ },
+ {
   "id": "simplify:8664b073-447b-46b0-82d0-fb4537c28015",
   "source": "simplify",
   "company": "Toyota Research Institute",
