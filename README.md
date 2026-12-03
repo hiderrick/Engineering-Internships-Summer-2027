@@ -3,11 +3,14 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-02 12:45 UTC — 722 active postings, 6 new this run._
+_Last updated: 2026-12-03 16:56 UTC — 726 active postings, 4 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| Texas Instruments | Systems Engineer Intern - MEMS | Dallas, TX | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016337) | 2026-12-02 |
 | Tesla | Test Engineer Intern - Vehicle Engineering | Palo Alto, CA; Fremont, CA; California | [Apply](https://www.tesla.com/careers/search/job/291555) | 2026-12-02 |
+| Rivet Industries | Hardware Engineer Intern | San Jose, CA; Bellevue, WA | [Apply](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true) | 2026-12-02 |
+| Emerson Electric | Digital Hardware Engineer Intern | Austin, TX | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) | 2026-12-02 |
 | Tesla | Manufacturing Test Engineering Intern | Houston, TX; Fremont, CA; Reno, NV | [Apply](https://www.tesla.com/careers/search/job/291709) | 2026-12-01 |
 | Sanofi | Manufacturing Science and Technology Intern | Swiftwater, PA | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1) | 2026-12-01 |
 | NCR Atleos | Robotics & Automation Intern | Dundee, UK | [Apply](https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213) | 2026-12-01 |
@@ -18,6 +21,7 @@ _Last updated: 2026-12-02 12:45 UTC — 722 active postings, 6 new this run._
 | Rockwell Automation | Hardware Engineer Intern - Power Motion | Mequon, WI; Eden Prairie, MN | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/PMB-Hardware-Engineering-Intern_R26-8346-1) | 2026-11-30 |
 | Meta | Research Scientist Intern - Optical Metrology | Redmond, WA | [Apply](https://www.metacareers.com/jobs/1454731929468335) | 2026-11-30 |
 | KLA | Engineering AI Analytics for Robotics Intern | Milpitas, CA | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387) | 2026-11-30 |
+| Anduril | Business Systems Engineer Intern | Costa Mesa, CA | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007) | 2026-11-30 |
 | Semtech | Test Engineer Intern | Bristol, UK | [Apply](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737) | 2026-11-27 |
 | PQShield | Hardware Engineer Intern - Placement Year | Oxford, UK | [Apply](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) | 2026-11-26 |
 | Tesla | Robotics Audio DSP Engineer Intern | Palo Alto, CA | [Apply](https://www.tesla.com/careers/search/job/291227) | 2026-11-25 |
