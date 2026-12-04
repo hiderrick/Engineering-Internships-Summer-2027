@@ -3,10 +3,19 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-03 16:56 UTC — 726 active postings, 4 new this run._
+_Last updated: 2026-12-04 13:43 UTC — 735 active postings, 9 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| Toyota Research Institute | Robotics Intern - Research Transfer and Operations | Los Altos, CA | [Apply](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply) | 2026-12-04 |
+| Sunday Robotics | Robotics Systems Engineer Intern | Redwood City, CA | [Apply](https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true) | 2026-12-04 |
+| Toyota Research Institute | Postdoctoral Researcher Intern - Trustworthy Learning under Uncertainty - Robotics | Los Altos, CA | [Apply](https://jobs.lever.co/tri/9bab5af0-4687-44ec-892f-ccfe3a7e68e4/apply) | 2026-12-03 |
+| Toyota Research Institute | Robotics Intern - Tactile Sensing | Cambridge, MA | [Apply](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply) | 2026-12-03 |
+| Texas Instruments | Product/Test Engineer Intern - Atd | Dallas, TX | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016) | 2026-12-03 |
+| SiMa.ai | VLSI CAD and Design Methodologies Intern | San Jose, CA | [Apply](https://jobs.jobvite.com/simaai/job/o9raBfw5?nl=1&nl=1&fr=false) | 2026-12-03 |
+| Meta | Research Scientist Intern - Robotics Sim-to-Real Learning | Redmond, WA | [Apply](https://www.metacareers.com/jobs/2080894872740181) | 2026-12-03 |
+| Draper | Systems Engineer Intern | Cambridge, MA | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1) | 2026-12-03 |
+| Analog Devices | Analog Design Engineer Intern | Beaverton, OR | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-OR-Beaverton/Analog-Design-Engineering-Intern_R268078) | 2026-12-03 |
 | Texas Instruments | Systems Engineer Intern - MEMS | Dallas, TX | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016337) | 2026-12-02 |
 | Tesla | Test Engineer Intern - Vehicle Engineering | Palo Alto, CA; Fremont, CA; California | [Apply](https://www.tesla.com/careers/search/job/291555) | 2026-12-02 |
 | Rivet Industries | Hardware Engineer Intern | San Jose, CA; Bellevue, WA | [Apply](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true) | 2026-12-02 |

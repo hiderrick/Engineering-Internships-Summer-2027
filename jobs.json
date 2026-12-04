@@ -1,5 +1,104 @@
 [
  {
+  "id": "simplify:9c29dbc8-cb0e-4206-8a66-5c62e2be5560",
+  "source": "simplify",
+  "company": "Toyota Research Institute",
+  "title": "Robotics Intern - Research Transfer and Operations",
+  "location": "Los Altos, CA",
+  "url": "https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply",
+  "date_posted": "2026-12-04",
+  "term": "N/A",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "simplify:4cd81082-8d61-4caa-8c93-17619bd07af0",
+  "source": "simplify",
+  "company": "Sunday Robotics",
+  "title": "Robotics Systems Engineer Intern",
+  "location": "Redwood City, CA",
+  "url": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true",
+  "date_posted": "2026-12-04",
+  "term": "Spring 2027",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "simplify:4fa11a30-dc72-4f73-9b56-7fcde2c04d45",
+  "source": "simplify",
+  "company": "Toyota Research Institute",
+  "title": "Postdoctoral Researcher Intern - Trustworthy Learning under Uncertainty - Robotics",
+  "location": "Los Altos, CA",
+  "url": "https://jobs.lever.co/tri/9bab5af0-4687-44ec-892f-ccfe3a7e68e4/apply",
+  "date_posted": "2026-12-03",
+  "term": "N/A",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "simplify:42fa7bef-edc6-429a-b9b6-a78f3be35392",
+  "source": "simplify",
+  "company": "Toyota Research Institute",
+  "title": "Robotics Intern - Tactile Sensing",
+  "location": "Cambridge, MA",
+  "url": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply",
+  "date_posted": "2026-12-03",
+  "term": "N/A",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "simplify:aa54dd51-bbb1-4309-bb70-06359f2061c8",
+  "source": "simplify",
+  "company": "Texas Instruments",
+  "title": "Product/Test Engineer Intern - Atd",
+  "location": "Dallas, TX",
+  "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016",
+  "date_posted": "2026-12-03",
+  "term": "N/A",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "simplify:f01f7048-0320-486b-90d6-08df95cf86e8",
+  "source": "simplify",
+  "company": "SiMa.ai",
+  "title": "VLSI CAD and Design Methodologies Intern",
+  "location": "San Jose, CA",
+  "url": "https://jobs.jobvite.com/simaai/job/o9raBfw5?nl=1&nl=1&fr=false",
+  "date_posted": "2026-12-03",
+  "term": "Winter 2027",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "simplify:9d127811-bd27-4937-abfb-0232529b511a",
+  "source": "simplify",
+  "company": "Meta",
+  "title": "Research Scientist Intern - Robotics Sim-to-Real Learning",
+  "location": "Redmond, WA",
+  "url": "https://www.metacareers.com/jobs/2080894872740181",
+  "date_posted": "2026-12-03",
+  "term": "N/A",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "simplify:35d537f7-d57b-4024-82b8-2463302e9f4e",
+  "source": "simplify",
+  "company": "Draper",
+  "title": "Systems Engineer Intern",
+  "location": "Cambridge, MA",
+  "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Engineering-Intern--Summer-2027-_JR003202-1",
+  "date_posted": "2026-12-03",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "id": "simplify:2def8634-3841-4101-af8f-19354f2ee016",
+  "source": "simplify",
+  "company": "Analog Devices",
+  "title": "Analog Design Engineer Intern",
+  "location": "Beaverton, OR",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-OR-Beaverton/Analog-Design-Engineering-Intern_R268078",
+  "date_posted": "2026-12-03",
+  "term": "N/A",
+  "first_seen": "2026-12-04"
+ },
+ {
   "id": "simplify:92b86f3e-586d-4d92-ba12-8d10987db5ac",
   "source": "simplify",
   "company": "Texas Instruments",
