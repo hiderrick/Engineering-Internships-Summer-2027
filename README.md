@@ -3,12 +3,15 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-04 22:14 UTC — 735 active postings._
+_Last updated: 2026-12-05 11:16 UTC — 738 active postings, 3 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
 | Toyota Research Institute | Robotics Intern - Research Transfer and Operations | Los Altos, CA | [Apply](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply) | 2026-12-04 |
+| Texas Instruments | Magnetics Systems Engineer Intern | Santa Clara, CA | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327) | 2026-12-04 |
 | Sunday Robotics | Robotics Systems Engineer Intern | Redwood City, CA | [Apply](https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true) | 2026-12-04 |
+| Rivian and Volkswagen Group Technologies | Mechanical Lab Engineering Intern | Palo Alto, CA | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application?embed=true) | 2026-12-04 |
+| OCLC | Test Engineer Intern | Dublin, OH | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Test-Engineer-Intern_R0003980) | 2026-12-04 |
 | Toyota Research Institute | Postdoctoral Researcher Intern - Trustworthy Learning under Uncertainty - Robotics | Los Altos, CA | [Apply](https://jobs.lever.co/tri/9bab5af0-4687-44ec-892f-ccfe3a7e68e4/apply) | 2026-12-03 |
 | Toyota Research Institute | Robotics Intern - Tactile Sensing | Cambridge, MA | [Apply](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149/apply) | 2026-12-03 |
 | Texas Instruments | Product/Test Engineer Intern - Atd | Dallas, TX | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016) | 2026-12-03 |
