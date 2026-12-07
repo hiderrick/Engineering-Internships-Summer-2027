@@ -3,10 +3,11 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-06 22:08 UTC — 739 active postings, 1 new this run._
+_Last updated: 2026-12-07 12:17 UTC — 740 active postings, 1 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| UK Atomic Energy Authority | Mechatronics Intern - Race | Abingdon, UK | [Apply](https://jobs.smartrecruiters.com/UKAtomicEnergyAuthority/744000165698490) | 2026-12-07 |
 | Skyworks | Test Engineer Intern | United States | [Apply](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors) | 2026-12-05 |
 | Toyota Research Institute | Robotics Intern - Research Transfer and Operations | Los Altos, CA | [Apply](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3/apply) | 2026-12-04 |
 | Texas Instruments | Magnetics Systems Engineer Intern | Santa Clara, CA | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327) | 2026-12-04 |
