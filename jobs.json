@@ -1,5 +1,104 @@
 [
  {
+  "id": "simplify:87d16d45-2fea-443a-b8f9-6e4ce0a3ba94",
+  "source": "simplify",
+  "company": "Komatsu",
+  "title": "Robotics Intern",
+  "location": "Warrendale, PA",
+  "url": "https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors",
+  "date_posted": "2026-12-11",
+  "term": "N/A",
+  "first_seen": "2026-12-11"
+ },
+ {
+  "id": "simplify:333dfeee-4910-4927-83e1-02d4fc01f56a",
+  "source": "simplify",
+  "company": "Waymo",
+  "title": "Vehicle Dynamics Modeling and Simulation Intern - MS/PhD",
+  "location": "Mountain View, CA",
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
+  "date_posted": "2026-12-10",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-11"
+ },
+ {
+  "id": "simplify:19488feb-4c66-4103-b998-32cad9552369",
+  "source": "simplify",
+  "company": "Texas Instruments",
+  "title": "Analog IC Design Engineer Intern - AI/ML",
+  "location": "Dallas, TX",
+  "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020320",
+  "date_posted": "2026-12-10",
+  "term": "N/A",
+  "first_seen": "2026-12-11"
+ },
+ {
+  "id": "simplify:49213335-4138-4e8d-9660-958315bf5f91",
+  "source": "simplify",
+  "company": "Rockwell Automation",
+  "title": "Robotics Integration & Development Co-op",
+  "location": "Waterloo, ON, Canada",
+  "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443",
+  "date_posted": "2026-12-10",
+  "term": "Spring 2027",
+  "first_seen": "2026-12-11"
+ },
+ {
+  "id": "simplify:c5f509d1-3152-4be2-8460-e02142bbc96b",
+  "source": "simplify",
+  "company": "Rockwell Automation",
+  "title": "Robotics Research Co-op - Computer Vision",
+  "location": "Waterloo, ON, Canada",
+  "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111",
+  "date_posted": "2026-12-10",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-11"
+ },
+ {
+  "id": "simplify:4b4c11dc-e6ca-43b0-a41d-12cfa13ef460",
+  "source": "simplify",
+  "company": "Micron Technology",
+  "title": "Design Engineer Intern",
+  "location": "San Jose, CA",
+  "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Design-Engineer_JR120379",
+  "date_posted": "2026-12-10",
+  "term": "N/A",
+  "first_seen": "2026-12-11"
+ },
+ {
+  "id": "simplify:8567866e-8665-4470-9756-de5bb522405e",
+  "source": "simplify",
+  "company": "General Dynamics Mission Systems",
+  "title": "Systems Engineer Intern",
+  "location": "Dedham, MA",
+  "url": "https://careers-gdms.icims.com/jobs/89953/job?mobile=true&needsRedirect=false",
+  "date_posted": "2026-12-10",
+  "term": "N/A",
+  "first_seen": "2026-12-11"
+ },
+ {
+  "id": "simplify:6fc6923a-dcf3-42fe-b3d5-da5f791dfacc",
+  "source": "simplify",
+  "company": "Booz Allen",
+  "title": "Systems Engineer Intern",
+  "location": "Fort Walton Beach, FL",
+  "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053",
+  "date_posted": "2026-12-10",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-11"
+ },
+ {
+  "id": "simplify:1b4c62fa-cacc-4b8f-83f9-0b6e8ba11151",
+  "source": "simplify",
+  "company": "Adobe",
+  "title": "Design Engineer Intern",
+  "location": "SF; San Jose, CA",
+  "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616",
+  "date_posted": "2026-12-10",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-11"
+ },
+ {
   "id": "simplify:66d450d2-ffd0-458d-990b-a4e317c115b9",
   "source": "simplify",
   "company": "Danaher",
