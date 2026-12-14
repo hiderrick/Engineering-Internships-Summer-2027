@@ -3,10 +3,11 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-13 16:46 UTC — 760 active postings, 1 new this run._
+_Last updated: 2026-12-14 18:06 UTC — 761 active postings, 1 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| Rockwell Automation | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110) | 2026-12-14 |
 | Terranova | Controls/Robotics Intern | Berkeley, CA | [Apply](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true) | 2026-12-12 |
 | Komatsu | Robotics Intern | Warrendale, PA | [Apply](https://komatsu.jobs/job/Warrendale-Robotics-Intern-PA-15086/1456400100/?ats=successfactors) | 2026-12-11 |
 | Base Power | Hardware Engineer Intern | San Carlos, CA | [Apply](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4/application?embed=true) | 2026-12-11 |
