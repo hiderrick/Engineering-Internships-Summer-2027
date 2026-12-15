@@ -1,5 +1,35 @@
 [
  {
+  "id": "linkedin:4502750884",
+  "source": "linkedin",
+  "company": "Powerus",
+  "title": "Manufacturing Engineering Intern",
+  "location": "Rock Hill, SC",
+  "url": "https://www.linkedin.com/jobs/view/4502750884",
+  "date_posted": "2026-12-15",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4502731655",
+  "source": "linkedin",
+  "company": "BD",
+  "title": "BD Summer Intern Program 2027 - R&D Intern (Biomedical or Mechanical Engineering)",
+  "location": "Franklin Lakes, NJ",
+  "url": "https://www.linkedin.com/jobs/view/4502731655",
+  "date_posted": "2026-12-15",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4502273907",
+  "source": "linkedin",
+  "company": "7-Eleven",
+  "title": "Robotics Engineering Intern",
+  "location": "Irving, TX",
+  "url": "https://www.linkedin.com/jobs/view/4502273907",
+  "date_posted": "2026-12-15",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "simplify:f561e207-adf4-4bdd-9e17-d79ae42e8b7d",
   "source": "simplify",
   "company": "Rockwell Automation",
@@ -11,6 +41,38 @@
   "first_seen": "2026-12-14"
  },
  {
+  "id": "simplify:e1f6f8c9-4d77-4b97-a0a2-793a9bc3ec75",
+  "source": "simplify",
+  "company": "DMC Engineering",
+  "title": "Test Systems Engineer Intern",
+  "location": "Seattle, WA",
+  "url": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008",
+  "date_posted": "2026-12-14",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4502258121",
+  "source": "linkedin",
+  "company": "ABB",
+  "title": "Manufacturing Engineering Intern",
+  "location": "Jonesboro, AR",
+  "url": "https://www.linkedin.com/jobs/view/4502258121",
+  "date_posted": "2026-12-14",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "simplify:20ad05a3-8b59-4e5e-9ba1-e96785a7f6a2",
+  "source": "simplify",
+  "company": "7-Eleven",
+  "title": "Robotics Engineer Intern",
+  "location": "Irving, TX",
+  "url": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977",
+  "date_posted": "2026-12-14",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "simplify:b5533da0-b5e3-4009-a4a4-af5226044a46",
   "source": "simplify",
   "company": "Terranova",
@@ -20,6 +82,46 @@
   "date_posted": "2026-12-12",
   "term": "Summer 2027",
   "first_seen": "2026-12-13"
+ },
+ {
+  "id": "linkedin:4501743413",
+  "source": "linkedin",
+  "company": "Terranova",
+  "title": "Controls/Robotics Intern \u2013 Summer 2027",
+  "location": "Berkeley, CA",
+  "url": "https://www.linkedin.com/jobs/view/4501743413",
+  "date_posted": "2026-12-12",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4501703387",
+  "source": "linkedin",
+  "company": "AISIN World Corp. of America",
+  "title": "Manufacturing Engineer Intern",
+  "location": "Crothersville, IN",
+  "url": "https://www.linkedin.com/jobs/view/4501703387",
+  "date_posted": "2026-12-12",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4499508461",
+  "source": "linkedin",
+  "company": "Vital Lyfe",
+  "title": "Mechanical Engineering Internship - Summer 2027",
+  "location": "Los Angeles Metropolitan Area",
+  "url": "https://www.linkedin.com/jobs/view/4499508461",
+  "date_posted": "2026-12-11",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4500143292",
+  "source": "linkedin",
+  "company": "Micron Technology",
+  "title": "Intern - Design Engineer",
+  "location": "San Jose, CA",
+  "url": "https://www.linkedin.com/jobs/view/4500143292",
+  "date_posted": "2026-12-11",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "simplify:87d16d45-2fea-443a-b8f9-6e4ce0a3ba94",
@@ -42,6 +144,16 @@
   "date_posted": "2026-12-11",
   "term": "N/A",
   "first_seen": "2026-12-12"
+ },
+ {
+  "id": "linkedin:4499632913",
+  "source": "linkedin",
+  "company": "yondu",
+  "title": "Mechatronics Intern (Spring)",
+  "location": "Gardena, CA",
+  "url": "https://www.linkedin.com/jobs/view/4499632913",
+  "date_posted": "2026-12-10",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "simplify:333dfeee-4910-4927-83e1-02d4fc01f56a",
@@ -88,6 +200,16 @@
   "first_seen": "2026-12-11"
  },
  {
+  "id": "linkedin:4499718630",
+  "source": "linkedin",
+  "company": "Miller Industries",
+  "title": "Robotic Automation Intern",
+  "location": "Ooltewah, TN",
+  "url": "https://www.linkedin.com/jobs/view/4499718630",
+  "date_posted": "2026-12-10",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "simplify:4b4c11dc-e6ca-43b0-a41d-12cfa13ef460",
   "source": "simplify",
   "company": "Micron Technology",
@@ -99,6 +221,26 @@
   "first_seen": "2026-12-11"
  },
  {
+  "id": "linkedin:4499629774",
+  "source": "linkedin",
+  "company": "Intuitive Machines",
+  "title": "Propulsion Intern - Aerospace Engineering",
+  "location": "Houston, TX",
+  "url": "https://www.linkedin.com/jobs/view/4499629774",
+  "date_posted": "2026-12-10",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4499640144",
+  "source": "linkedin",
+  "company": "Intuitive Machines",
+  "title": "Avionics Engineer \u2013 EE Design Engineer Intern",
+  "location": "Houston, TX",
+  "url": "https://www.linkedin.com/jobs/view/4499640144",
+  "date_posted": "2026-12-10",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "simplify:8567866e-8665-4470-9756-de5bb522405e",
   "source": "simplify",
   "company": "General Dynamics Mission Systems",
@@ -108,6 +250,26 @@
   "date_posted": "2026-12-10",
   "term": "N/A",
   "first_seen": "2026-12-11"
+ },
+ {
+  "id": "linkedin:4498341356",
+  "source": "linkedin",
+  "company": "Firefly Aerospace",
+  "title": "Internship - Propulsion Engineering - Spring 2027",
+  "location": "Cedar Park, TX",
+  "url": "https://www.linkedin.com/jobs/view/4498341356",
+  "date_posted": "2026-12-10",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4501040904",
+  "source": "linkedin",
+  "company": "Contoro Robotics",
+  "title": "Robotics Engineer Intern, Mechanical",
+  "location": "Austin, TX",
+  "url": "https://www.linkedin.com/jobs/view/4501040904",
+  "date_posted": "2026-12-10",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "simplify:6fc6923a-dcf3-42fe-b3d5-da5f791dfacc",
@@ -132,6 +294,16 @@
   "first_seen": "2026-12-11"
  },
  {
+  "id": "linkedin:4500083557",
+  "source": "linkedin",
+  "company": "Planet",
+  "title": "Intern, Spacecraft Systems Engineering",
+  "location": "San Francisco, CA",
+  "url": "https://www.linkedin.com/jobs/view/4500083557",
+  "date_posted": "2026-12-09",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "simplify:66d450d2-ffd0-458d-990b-a4e317c115b9",
   "source": "simplify",
   "company": "Danaher",
@@ -154,6 +326,16 @@
   "first_seen": "2026-12-10"
  },
  {
+  "id": "linkedin:4498541087",
+  "source": "linkedin",
+  "company": "Amazon",
+  "title": "Robotics - System Admin Engineer Intern 2027",
+  "location": "Austin, TX",
+  "url": "https://www.linkedin.com/jobs/view/4498541087",
+  "date_posted": "2026-12-09",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "simplify:d5d09226-52fc-4231-968a-bb917931cf1f",
   "source": "simplify",
   "company": "Western Digital",
@@ -165,6 +347,16 @@
   "first_seen": "2026-12-09"
  },
  {
+  "id": "linkedin:4483232098",
+  "source": "linkedin",
+  "company": "WSP in the U.S.",
+  "title": "Mechanical Engineering Intern - Summer 2027",
+  "location": "Boise, ID",
+  "url": "https://www.linkedin.com/jobs/view/4483232098",
+  "date_posted": "2026-12-08",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "simplify:bdc60487-2e99-43d9-aaca-3923bf150f75",
   "source": "simplify",
   "company": "Kepler Communications",
@@ -174,6 +366,36 @@
   "date_posted": "2026-12-08",
   "term": "Summer 2027",
   "first_seen": "2026-12-09"
+ },
+ {
+  "id": "linkedin:4496826457",
+  "source": "linkedin",
+  "company": "Johns Hopkins Applied Physics Laboratory",
+  "title": "2027 Internship - Mechanical Engineer- Intelligence Surveillance & Reconnaissance",
+  "location": "Laurel, MD",
+  "url": "https://www.linkedin.com/jobs/view/4496826457",
+  "date_posted": "2026-12-08",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4490175004",
+  "source": "linkedin",
+  "company": "Forterra",
+  "title": "2027 Intern - Mechanical Engineer",
+  "location": "Clarksburg, MD",
+  "url": "https://www.linkedin.com/jobs/view/4490175004",
+  "date_posted": "2026-12-08",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4487953038",
+  "source": "linkedin",
+  "company": "ArcBest | Vaux",
+  "title": "Intern, Mechatronics Engineer - 2027 Vaux",
+  "location": "Fort Smith, AR",
+  "url": "https://www.linkedin.com/jobs/view/4487953038",
+  "date_posted": "2026-12-08",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "simplify:cadd828d-df7f-40a4-861d-864cb6528cec",
@@ -209,6 +431,16 @@
   "first_seen": "2026-12-08"
  },
  {
+  "id": "linkedin:4496469865",
+  "source": "linkedin",
+  "company": "Nabors Industries",
+  "title": "Intern - Robotics/Mechatronics Engineering (Canrig)",
+  "location": "Houston, TX",
+  "url": "https://www.linkedin.com/jobs/view/4496469865",
+  "date_posted": "2026-12-07",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "simplify:6d6f1cdd-9da2-444d-b96e-c7d216ed182a",
   "source": "simplify",
   "company": "Meta",
@@ -218,6 +450,28 @@
   "date_posted": "2026-12-07",
   "term": "N/A",
   "first_seen": "2026-12-08"
+ },
+ {
+  "id": "simplify:3067b407-5e81-4ecb-9305-1c72371525a5",
+  "source": "simplify",
+  "company": "Lilly USA",
+  "title": "Advanced Intelligence PhD Agentic AI for Manufacturing Intern",
+  "location": "Indianapolis, IN",
+  "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Agentic-AI-for-Manufacturing-Internship_R-116772",
+  "date_posted": "2026-12-07",
+  "term": "N/A",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "simplify:9bf6390c-6ee8-41d6-aca7-e47494d5f1d0",
+  "source": "simplify",
+  "company": "Lilly USA",
+  "title": "Embodied AI Engineer Intern - Advanced Intelligence - Real-World Manufacturing",
+  "location": "Indianapolis, IN",
+  "url": "https://lilly.wd115.myworkdayjobs.com/cmp/job/US-Indianapolis-IN/Advanced-Intelligence-PhD-Embodied-AI-for-Real-World-Manufacturing-Internship_R-116771",
+  "date_posted": "2026-12-07",
+  "term": "N/A",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "simplify:4ad6e24a-801f-4437-af92-316b097fbc33",
@@ -251,6 +505,26 @@
   "date_posted": "2026-12-05",
   "term": "N/A",
   "first_seen": "2026-12-06"
+ },
+ {
+  "id": "linkedin:4496179196",
+  "source": "linkedin",
+  "company": "NYC Department of Environmental Protection (NYC DEP)",
+  "title": "DESIGN ENGINEER INTERN",
+  "location": "Queens, NY",
+  "url": "https://www.linkedin.com/jobs/view/4496179196",
+  "date_posted": "2026-12-05",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4498903199",
+  "source": "linkedin",
+  "company": "L3Harris Technologies",
+  "title": "Manufacturing Engineering Intern",
+  "location": "Mason, OH",
+  "url": "https://www.linkedin.com/jobs/view/4498903199",
+  "date_posted": "2026-12-05",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "simplify:9c29dbc8-cb0e-4206-8a66-5c62e2be5560",
@@ -306,6 +580,26 @@
   "date_posted": "2026-12-04",
   "term": "N/A",
   "first_seen": "2026-12-05"
+ },
+ {
+  "id": "linkedin:4497397278",
+  "source": "linkedin",
+  "company": "Enercon Services, Inc.",
+  "title": "Part-Time Intern- Mechanical Engineer - Nuclear Service Group- West Coast Team",
+  "location": "Glendale, AZ",
+  "url": "https://www.linkedin.com/jobs/view/4497397278",
+  "date_posted": "2026-12-04",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4497386508",
+  "source": "linkedin",
+  "company": "DZYNE Technologies",
+  "title": "Intern, Manufacturing Engineering",
+  "location": "Irvine, CA",
+  "url": "https://www.linkedin.com/jobs/view/4497386508",
+  "date_posted": "2026-12-04",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "simplify:4fa11a30-dc72-4f73-9b56-7fcde2c04d45",
@@ -418,6 +712,26 @@
   "first_seen": "2026-12-03"
  },
  {
+  "id": "linkedin:4496957699",
+  "source": "linkedin",
+  "company": "Packet Digital",
+  "title": "Hardware Engineer - Intern",
+  "location": "Fargo, ND",
+  "url": "https://www.linkedin.com/jobs/view/4496957699",
+  "date_posted": "2026-12-02",
+  "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4496934736",
+  "source": "linkedin",
+  "company": "General Dynamics Mission Systems",
+  "title": "Manufacturing Engineering Intern",
+  "location": "Scottsdale, AZ",
+  "url": "https://www.linkedin.com/jobs/view/4496934736",
+  "date_posted": "2026-12-02",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "simplify:30f970e3-d807-44e8-9c02-6e0c2f6865e8",
   "source": "simplify",
   "company": "Emerson Electric",
@@ -495,6 +809,16 @@
   "first_seen": "2026-12-01"
  },
  {
+  "id": "linkedin:4496392439",
+  "source": "linkedin",
+  "company": "Toyota Research Institute",
+  "title": "Robotics Intern, Mobile Manipulation",
+  "location": "Los Altos, CA",
+  "url": "https://www.linkedin.com/jobs/view/4496392439",
+  "date_posted": "2026-11-30",
+  "first_seen": "2026-12-15"
+ },
+ {
   "id": "simplify:35078432-ca48-4e07-b0d4-997ab0591ae9",
   "source": "simplify",
   "company": "Texas Instruments",
@@ -548,6 +872,16 @@
   "date_posted": "2026-11-30",
   "term": "Summer 2027",
   "first_seen": "2026-12-03"
+ },
+ {
+  "id": "linkedin:4480571081",
+  "source": "linkedin",
+  "company": "Quanta Power Solutions",
+  "title": "Mechanical Engineer Intern",
+  "location": "Greater Birmingham, Alabama Area",
+  "url": "https://www.linkedin.com/jobs/view/4480571081",
+  "date_posted": "2026-11-29",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "simplify:391f3b42-c6e4-4d35-8aa2-fd0ac8ba5a7a",
@@ -644,6 +978,16 @@
   "date_posted": "2026-11-24",
   "term": "N/A",
   "first_seen": "2026-11-28"
+ },
+ {
+  "id": "linkedin:4468171798",
+  "source": "linkedin",
+  "company": "Symbotic",
+  "title": "Intern- PhD Applied Scientist, Robotics Planning",
+  "location": "Wilmington, MA",
+  "url": "https://www.linkedin.com/jobs/view/4468171798",
+  "date_posted": "2026-11-24",
+  "first_seen": "2026-12-15"
  },
  {
   "id": "simplify:8e244c2a-10fd-404a-89ce-22136a00bce1",
