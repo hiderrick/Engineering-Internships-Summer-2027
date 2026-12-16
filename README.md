@@ -3,11 +3,13 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-15 22:19 UTC — 795 active postings, 34 new this run._
+_Last updated: 2026-12-16 13:47 UTC — 797 active postings, 2 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
 | Powerus | Manufacturing Engineering Intern | Rock Hill, SC | [Apply](https://www.linkedin.com/jobs/view/4502750884) | 2026-12-15 |
+| Micron Technology | ATE Test Engineer Intern - DRAM | Boise, ID | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137) | 2026-12-15 |
+| Bright Machines | Robotics Engineer Intern | Burlingame, CA | [Apply](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) | 2026-12-15 |
 | BD | BD Summer Intern Program 2027 - R&D Intern (Biomedical or Mechanical Engineering) | Franklin Lakes, NJ | [Apply](https://www.linkedin.com/jobs/view/4502731655) | 2026-12-15 |
 | 7-Eleven | Robotics Engineering Intern | Irving, TX | [Apply](https://www.linkedin.com/jobs/view/4502273907) | 2026-12-15 |
 | Rockwell Automation | Robotics Research Co-op - Physical AI | Waterloo, ON, Canada | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110) | 2026-12-14 |
