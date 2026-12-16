@@ -3,10 +3,11 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-16 13:47 UTC — 797 active postings, 2 new this run._
+_Last updated: 2026-12-16 22:25 UTC — 798 active postings, 1 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| Meta | Robotics Intern | Menlo Park, CA | [Apply](https://www.metacareers.com/jobs/1019098644606906) | 2026-12-16 |
 | Powerus | Manufacturing Engineering Intern | Rock Hill, SC | [Apply](https://www.linkedin.com/jobs/view/4502750884) | 2026-12-15 |
 | Micron Technology | ATE Test Engineer Intern - DRAM | Boise, ID | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137) | 2026-12-15 |
 | Bright Machines | Robotics Engineer Intern | Burlingame, CA | [Apply](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) | 2026-12-15 |
