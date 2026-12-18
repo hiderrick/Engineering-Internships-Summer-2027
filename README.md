@@ -3,10 +3,13 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-17 19:26 UTC — 799 active postings._
+_Last updated: 2026-12-18 08:57 UTC — 802 active postings, 3 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| Hitachi | Robotics Intern | Novi, MI | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119) | 2026-12-17 |
+| Extant Aerospace | Test Engineer Intern | Melbourne, FL | [Apply](https://extantaero.bamboohr.com/careers/206/) | 2026-12-17 |
+| Analog Devices | RF Design Engineer Intern | Wilmington, MA | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1) | 2026-12-17 |
 | Toyota Research Institute | Robotics Intern - Interactive Robot Policy Learning | Cambridge, MA | [Apply](https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab/apply) | 2026-12-16 |
 | Meta | Robotics Intern | Menlo Park, CA | [Apply](https://www.metacareers.com/jobs/1019098644606906) | 2026-12-16 |
 | Powerus | Manufacturing Engineering Intern | Rock Hill, SC | [Apply](https://www.linkedin.com/jobs/view/4502750884) | 2026-12-15 |
