@@ -3,10 +3,12 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-18 19:21 UTC — 802 active postings._
+_Last updated: 2026-12-19 08:44 UTC — 804 active postings, 2 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| Synopsys | S&A Mechanical Intern | Canonsburg, PA | [Apply](https://synopsys.avature.net/careers/JobDetail/20122) | 2026-12-18 |
+| Lucid Motors | Advanced Manufacturing Technology Intern - Tech Development | Phoenix, AZ | [Apply](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) | 2026-12-18 |
 | Hitachi | Robotics Intern | Novi, MI | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119) | 2026-12-17 |
 | Extant Aerospace | Test Engineer Intern | Melbourne, FL | [Apply](https://extantaero.bamboohr.com/careers/206/) | 2026-12-17 |
 | Analog Devices | RF Design Engineer Intern | Wilmington, MA | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1) | 2026-12-17 |
