@@ -1,5 +1,76 @@
 [
  {
+  "id": "linkedin:4502088299",
+  "source": "linkedin",
+  "company": "Teledyne Qioptiq",
+  "title": "Mechanical Engineering Intern",
+  "location": "Miamisburg, OH",
+  "url": "https://www.linkedin.com/jobs/view/4502088299",
+  "date_posted": "2026-12-21",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "linkedin:4504051806",
+  "source": "linkedin",
+  "company": "TW Automation LC",
+  "title": "Robotic Engineering Intern",
+  "location": "Kansas City Metropolitan Area",
+  "url": "https://www.linkedin.com/jobs/view/4504051806",
+  "date_posted": "2026-12-21",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "simplify:7039a05e-e7b4-4deb-8812-93d1b8e44c50",
+  "source": "simplify",
+  "company": "Genentech",
+  "title": "Summer Intern - Structure & Simulation, AIDD",
+  "location": "South SF",
+  "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333",
+  "date_posted": "2026-12-21",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "linkedin:4504855500",
+  "source": "linkedin",
+  "company": "Cyclonaire- Pneumatic Conveying Solutions",
+  "title": "Mechatronics Intern",
+  "location": "York, NE",
+  "url": "https://www.linkedin.com/jobs/view/4504855500",
+  "date_posted": "2026-12-21",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "linkedin:4504535644",
+  "source": "linkedin",
+  "company": "moss",
+  "title": "Spring '27 Intern - Mechanical Engineering",
+  "location": "San Francisco, CA",
+  "url": "https://www.linkedin.com/jobs/view/4504535644",
+  "date_posted": "2026-12-20",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "linkedin:4504546229",
+  "source": "linkedin",
+  "company": "moss",
+  "title": "Spring '27 Intern - ML / Perception / Robotics",
+  "location": "San Francisco, CA",
+  "url": "https://www.linkedin.com/jobs/view/4504546229",
+  "date_posted": "2026-12-20",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "linkedin:4503345571",
+  "source": "linkedin",
+  "company": "Niterra North America, Inc.",
+  "title": "Product Design Engineer Intern",
+  "location": "Wixom, MI",
+  "url": "https://www.linkedin.com/jobs/view/4503345571",
+  "date_posted": "2026-12-19",
+  "first_seen": "2026-12-21"
+ },
+ {
   "id": "simplify:378ad903-eedd-421e-96b0-5179809b1c42",
   "source": "simplify",
   "company": "Synopsys",
@@ -11,6 +82,16 @@
   "first_seen": "2026-12-19"
  },
  {
+  "id": "linkedin:4503980081",
+  "source": "linkedin",
+  "company": "Parker Hannifin",
+  "title": "Mechanical Engineering Intern",
+  "location": "Buffalo, NY",
+  "url": "https://www.linkedin.com/jobs/view/4503980081",
+  "date_posted": "2026-12-18",
+  "first_seen": "2026-12-21"
+ },
+ {
   "id": "simplify:61a42d62-3b68-4c6a-935a-1575709d088c",
   "source": "simplify",
   "company": "Lucid Motors",
@@ -20,6 +101,26 @@
   "date_posted": "2026-12-18",
   "term": "N/A",
   "first_seen": "2026-12-19"
+ },
+ {
+  "id": "linkedin:4503284909",
+  "source": "linkedin",
+  "company": "Zipline",
+  "title": "Mechanical Engineer Intern (Summer 2027)",
+  "location": "South San Francisco, CA",
+  "url": "https://www.linkedin.com/jobs/view/4503284909",
+  "date_posted": "2026-12-17",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "linkedin:4501651075",
+  "source": "linkedin",
+  "company": "The Aerospace Corporation",
+  "title": "2027 Flight Loads Structural Dynamics Undergraduate Intern",
+  "location": "El Segundo, CA",
+  "url": "https://www.linkedin.com/jobs/view/4501651075",
+  "date_posted": "2026-12-17",
+  "first_seen": "2026-12-21"
  },
  {
   "id": "simplify:0ca263aa-0365-439b-8e2b-8cb351afcda8",
@@ -55,6 +156,16 @@
   "first_seen": "2026-12-18"
  },
  {
+  "id": "linkedin:4503726630",
+  "source": "linkedin",
+  "company": "AMETEK",
+  "title": "Manufacturing Engineering Intern",
+  "location": "Woodstock, NY",
+  "url": "https://www.linkedin.com/jobs/view/4503726630",
+  "date_posted": "2026-12-17",
+  "first_seen": "2026-12-21"
+ },
+ {
   "id": "simplify:9073cb5c-7583-47a4-a6b6-7ce4410bcecf",
   "source": "simplify",
   "company": "Toyota Research Institute",
@@ -64,6 +175,16 @@
   "date_posted": "2026-12-16",
   "term": "N/A",
   "first_seen": "2026-12-17"
+ },
+ {
+  "id": "linkedin:4477858996",
+  "source": "linkedin",
+  "company": "Sandisk",
+  "title": "Summer 2027 Intern - Circuit Design Engineer",
+  "location": "Folsom, CA",
+  "url": "https://www.linkedin.com/jobs/view/4477858996",
+  "date_posted": "2026-12-16",
+  "first_seen": "2026-12-21"
  },
  {
   "id": "simplify:e76e74a0-9ae8-4e87-b583-d6915f02d0c1",
@@ -77,6 +198,16 @@
   "first_seen": "2026-12-16"
  },
  {
+  "id": "linkedin:4503283560",
+  "source": "linkedin",
+  "company": "AMETEK",
+  "title": "Manufacturing Intern",
+  "location": "Brentwood, NY",
+  "url": "https://www.linkedin.com/jobs/view/4503283560",
+  "date_posted": "2026-12-16",
+  "first_seen": "2026-12-21"
+ },
+ {
   "id": "linkedin:4502750884",
   "source": "linkedin",
   "company": "Powerus",
@@ -85,6 +216,16 @@
   "url": "https://www.linkedin.com/jobs/view/4502750884",
   "date_posted": "2026-12-15",
   "first_seen": "2026-12-15"
+ },
+ {
+  "id": "linkedin:4501838849",
+  "source": "linkedin",
+  "company": "Oshkosh Delivery",
+  "title": "MECHANICAL ENGINEER INTERN",
+  "location": "Oshkosh, WI",
+  "url": "https://www.linkedin.com/jobs/view/4501838849",
+  "date_posted": "2026-12-15",
+  "first_seen": "2026-12-21"
  },
  {
   "id": "simplify:6de8ebb2-3123-446b-8488-7757d476470a",
@@ -98,6 +239,26 @@
   "first_seen": "2026-12-16"
  },
  {
+  "id": "linkedin:4486420274",
+  "source": "linkedin",
+  "company": "Kratos Defense and Security Solutions",
+  "title": "Engineering Intern - Space & Propulsion Systems",
+  "location": "Birmingham, AL",
+  "url": "https://www.linkedin.com/jobs/view/4486420274",
+  "date_posted": "2026-12-15",
+  "first_seen": "2026-12-21"
+ },
+ {
+  "id": "linkedin:4481822195",
+  "source": "linkedin",
+  "company": "Delek US",
+  "title": "Mechanical Engineer Intern",
+  "location": "Tyler, TX",
+  "url": "https://www.linkedin.com/jobs/view/4481822195",
+  "date_posted": "2026-12-15",
+  "first_seen": "2026-12-21"
+ },
+ {
   "id": "simplify:8863af05-0bea-4830-bf97-9dfede34987a",
   "source": "simplify",
   "company": "Bright Machines",
@@ -107,6 +268,16 @@
   "date_posted": "2026-12-15",
   "term": "N/A",
   "first_seen": "2026-12-16"
+ },
+ {
+  "id": "linkedin:4501848707",
+  "source": "linkedin",
+  "company": "Bright Machines",
+  "title": "Robotics Engineering Intern",
+  "location": "Burlingame, CA",
+  "url": "https://www.linkedin.com/jobs/view/4501848707",
+  "date_posted": "2026-12-15",
+  "first_seen": "2026-12-21"
  },
  {
   "id": "linkedin:4502731655",
@@ -275,6 +446,16 @@
   "date_posted": "2026-12-10",
   "term": "N/A",
   "first_seen": "2026-12-11"
+ },
+ {
+  "id": "linkedin:4492085342",
+  "source": "linkedin",
+  "company": "STERIS",
+  "title": "Mechanical Engineering Intern - Summer 2027",
+  "location": "Mentor, OH",
+  "url": "https://www.linkedin.com/jobs/view/4492085342",
+  "date_posted": "2026-12-10",
+  "first_seen": "2026-12-21"
  },
  {
   "id": "simplify:49213335-4138-4e8d-9660-958315bf5f91",
@@ -487,6 +668,16 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "linkedin:4500019864",
+  "source": "linkedin",
+  "company": "Bloom Energy",
+  "title": "Mechanical Engineering Intern",
+  "location": "San Jose, CA",
+  "url": "https://www.linkedin.com/jobs/view/4500019864",
+  "date_posted": "2026-12-08",
+  "first_seen": "2026-12-21"
+ },
+ {
   "id": "linkedin:4487953038",
   "source": "linkedin",
   "company": "ArcBest | Vaux",
@@ -506,6 +697,16 @@
   "date_posted": "2026-12-08",
   "term": "Spring 2027",
   "first_seen": "2026-12-09"
+ },
+ {
+  "id": "linkedin:4498647829",
+  "source": "linkedin",
+  "company": "Westinghouse Electric Company",
+  "title": "Summer Intern - Field Services Mechanical Engineering",
+  "location": "Madison, PA",
+  "url": "https://www.linkedin.com/jobs/view/4498647829",
+  "date_posted": "2026-12-07",
+  "first_seen": "2026-12-21"
  },
  {
   "id": "simplify:317260ae-8aee-4ce2-a46a-8210ff04f4a0",
@@ -701,6 +902,16 @@
   "first_seen": "2026-12-15"
  },
  {
+  "id": "linkedin:4497378822",
+  "source": "linkedin",
+  "company": "DZYNE Technologies",
+  "title": "Intern, Mechanical Engineering",
+  "location": "Irvine, CA",
+  "url": "https://www.linkedin.com/jobs/view/4497378822",
+  "date_posted": "2026-12-04",
+  "first_seen": "2026-12-21"
+ },
+ {
   "id": "simplify:4fa11a30-dc72-4f73-9b56-7fcde2c04d45",
   "source": "simplify",
   "company": "Toyota Research Institute",
@@ -840,6 +1051,16 @@
   "date_posted": "2026-12-02",
   "term": "N/A",
   "first_seen": "2026-12-03"
+ },
+ {
+  "id": "linkedin:4489925486",
+  "source": "linkedin",
+  "company": "Clean Harbors",
+  "title": "Mechanical Engineering Intern Industrial Services | Summer 2027",
+  "location": "Canal Fulton, OH",
+  "url": "https://www.linkedin.com/jobs/view/4489925486",
+  "date_posted": "2026-12-02",
+  "first_seen": "2026-12-21"
  },
  {
   "id": "simplify:472c54f8-bce0-4d4c-88dd-a942811a9e72",
@@ -2987,6 +3208,16 @@
   "date_posted": "2026-11-02",
   "term": "N/A",
   "first_seen": "2026-11-03"
+ },
+ {
+  "id": "linkedin:4486465210",
+  "source": "linkedin",
+  "company": "Astro Mechanica",
+  "title": "Propulsion Engineering Intern",
+  "location": "San Francisco, CA",
+  "url": "https://www.linkedin.com/jobs/view/4486465210",
+  "date_posted": "2026-11-02",
+  "first_seen": "2026-12-21"
  },
  {
   "id": "simplify:ac27249b-0f36-44ff-a07c-513168c4e98b",
@@ -6263,6 +6494,16 @@
   "first_seen": "2026-10-01"
  },
  {
+  "id": "linkedin:4471795097",
+  "source": "linkedin",
+  "company": "Dimensional Innovations",
+  "title": "Design Engineer Intern",
+  "location": "Shawnee, KS",
+  "url": "https://www.linkedin.com/jobs/view/4471795097",
+  "date_posted": "2026-09-30",
+  "first_seen": "2026-12-21"
+ },
+ {
   "id": "greenhouse:astranis:4704740006",
   "source": "greenhouse",
   "company": "Astranis",
@@ -6530,6 +6771,16 @@
   "url": "https://www.linkedin.com/jobs/view/4473067323",
   "date_posted": "2026-09-29",
   "first_seen": "2026-09-30"
+ },
+ {
+  "id": "linkedin:4471546941",
+  "source": "linkedin",
+  "company": "Voyager Technologies",
+  "title": "2027 Mechanical Engineering Intern",
+  "location": "Long Beach, CA",
+  "url": "https://www.linkedin.com/jobs/view/4471546941",
+  "date_posted": "2026-09-28",
+  "first_seen": "2026-12-21"
  },
  {
   "id": "linkedin:4471230312",
@@ -7425,6 +7676,16 @@
   "first_seen": "2026-09-30"
  },
  {
+  "id": "linkedin:4468364220",
+  "source": "linkedin",
+  "company": "PAE",
+  "title": "Mechanical Engineer Internship Summer 2027 - Los Angeles, CA",
+  "location": "Los Angeles, CA",
+  "url": "https://www.linkedin.com/jobs/view/4468364220",
+  "date_posted": "2026-09-17",
+  "first_seen": "2026-12-21"
+ },
+ {
   "id": "simplify:a4df1ba6-a9b3-47cb-ad51-5515e6284b2e",
   "source": "simplify",
   "company": "Johns Hopkins Applied Physics Laboratory",
@@ -8017,6 +8278,16 @@
   "url": "https://www.linkedin.com/jobs/view/4468288813",
   "date_posted": "2026-09-07",
   "first_seen": "2026-09-30"
+ },
+ {
+  "id": "linkedin:4460737670",
+  "source": "linkedin",
+  "company": "Westmor Industries",
+  "title": "Mechanical Engineer Intern - Summer 2027",
+  "location": "Morris, MN",
+  "url": "https://www.linkedin.com/jobs/view/4460737670",
+  "date_posted": "2026-09-03",
+  "first_seen": "2026-12-21"
  },
  {
   "id": "linkedin:4460740577",
