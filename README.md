@@ -3,11 +3,12 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-22 09:39 UTC — 833 active postings, 2 new this run._
+_Last updated: 2026-12-22 20:36 UTC — 834 active postings, 1 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
 | Seagate Technology | Manufacturing Execution Systems Intern | Londonderry, UK | [Apply](https://seagatecareers.com/job/DerryLondonderry-Manufacturing-Execution-Systems-Intern/1456793500/?ats=successfactors) | 2026-12-22 |
+| Collaborative Robotics | Robotics Engineer Intern | Santa Clara, CA | [Apply](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true) | 2026-12-22 |
 | Verkada | Hardware Engineer Co-op | San Mateo, CA | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | 2026-12-21 |
 | Teledyne Qioptiq | Mechanical Engineering Intern | Miamisburg, OH | [Apply](https://www.linkedin.com/jobs/view/4502088299) | 2026-12-21 |
 | TW Automation LC | Robotic Engineering Intern | Kansas City Metropolitan Area | [Apply](https://www.linkedin.com/jobs/view/4504051806) | 2026-12-21 |
