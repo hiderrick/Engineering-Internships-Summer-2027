@@ -3,17 +3,36 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-24 09:35 UTC — 836 active postings._
+_Last updated: 2026-12-24 20:21 UTC — 857 active postings, 21 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| Parker Hannifin | Manufacturing Engineering Intern | Hauppauge, NY | [Apply](https://www.linkedin.com/jobs/view/4506118870) | 2026-12-24 |
+| Microsoft | Research Intern - Robotics and Control | Cambridge, UK | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557158988) | 2026-12-24 |
+| Lockheed Martin | Systems Engineer Intern | Sunnyvale, CA | [Apply](https://www.linkedin.com/jobs/view/4504209924) | 2026-12-24 |
+| Analog Devices | Analog Design Engineer Intern | Chandler, AZ | [Apply](https://www.linkedin.com/jobs/view/4503878832) | 2026-12-24 |
+| AAF International - Power & Industrial Group | Manufacturing Engineer INTERN - Fayetteville, Arkansas | Fayetteville, AR | [Apply](https://www.linkedin.com/jobs/view/4506197219) | 2026-12-24 |
+| Rocketdyne | Manufacturing Engineering Intern (Summer 2027) | Redmond, WA | [Apply](https://www.linkedin.com/jobs/view/4503845117) | 2026-12-23 |
+| KLA | Mechanical Engineering Intern | Milpitas, CA | [Apply](https://www.linkedin.com/jobs/view/4503565780) | 2026-12-23 |
+| JOST International | Mechatronics Engineering Intern MI | Grand Haven, MI | [Apply](https://www.linkedin.com/jobs/view/4504932441) | 2026-12-23 |
+| INNIO Group | Maintenance Robotic & Automation Intern | Waukesha, WI | [Apply](https://www.linkedin.com/jobs/view/4504908844) | 2026-12-23 |
+| DwyerOmega | Manufacturing Engineering Intern | San Marcos, CA | [Apply](https://www.linkedin.com/jobs/view/4503837210) | 2026-12-23 |
+| Contoro Robotics | Robotics Engineer Intern, Mechanical | Austin, TX | [Apply](https://www.linkedin.com/jobs/view/4504696583) | 2026-12-23 |
 | Booz Allen | Hardware Test Engineer Intern | Rome, NY | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869) | 2026-12-23 |
+| AriensCo | Manufacturing Engineering Intern | Brillion, WI | [Apply](https://www.linkedin.com/jobs/view/4504942076) | 2026-12-23 |
+| Antunes | Manufacturing Engineering Intern | Carol Stream, IL | [Apply](https://www.linkedin.com/jobs/view/4505978614) | 2026-12-23 |
 | Analog Devices | Analog Design Engineer Intern | Chandler, AZ | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180) | 2026-12-23 |
+| Verkada | Hardware Engineer (Summer Co-Op 2027) | San Mateo, CA | [Apply](https://www.linkedin.com/jobs/view/4505127170) | 2026-12-22 |
 | Seagate Technology | Manufacturing Execution Systems Intern | Londonderry, UK | [Apply](https://seagatecareers.com/job/DerryLondonderry-Manufacturing-Execution-Systems-Intern/1456793500/?ats=successfactors) | 2026-12-22 |
+| Lincode | Robotics Engineering Intern \| Newlab, Detroit | Detroit, MI | [Apply](https://www.linkedin.com/jobs/view/4504091463) | 2026-12-22 |
 | Collaborative Robotics | Robotics Engineer Intern | Santa Clara, CA | [Apply](https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true) | 2026-12-22 |
+| Cobot | Robotics Integration Engineering Intern | Santa Clara, CA | [Apply](https://www.linkedin.com/jobs/view/4505475515) | 2026-12-22 |
+| AV | Summer 2027 Autonomy & Robotics Engineering Intern | Moorpark, CA | [Apply](https://www.linkedin.com/jobs/view/4505486500) | 2026-12-22 |
+| WSP in the U.S. | Mechanical Engineering Intern- Summer 2027 | New York, NY | [Apply](https://www.linkedin.com/jobs/view/4504891424) | 2026-12-21 |
 | Verkada | Hardware Engineer Co-op | San Mateo, CA | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | 2026-12-21 |
 | Teledyne Qioptiq | Mechanical Engineering Intern | Miamisburg, OH | [Apply](https://www.linkedin.com/jobs/view/4502088299) | 2026-12-21 |
 | TW Automation LC | Robotic Engineering Intern | Kansas City Metropolitan Area | [Apply](https://www.linkedin.com/jobs/view/4504051806) | 2026-12-21 |
+| Miller Industries, LLC | Internship - Mechanical Engineering - 2027 | Fenton, MI | [Apply](https://www.linkedin.com/jobs/view/4504087408) | 2026-12-21 |
 | Genentech | Summer Intern - Structure & Simulation, AIDD | South SF | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Structure---Simulation--AIDD-_202612-131333) | 2026-12-21 |
 | Cyclonaire- Pneumatic Conveying Solutions | Mechatronics Intern | York, NE | [Apply](https://www.linkedin.com/jobs/view/4504855500) | 2026-12-21 |
 | moss | Spring '27 Intern - Mechanical Engineering | San Francisco, CA | [Apply](https://www.linkedin.com/jobs/view/4504535644) | 2026-12-20 |
@@ -36,6 +55,7 @@ _Last updated: 2026-12-24 09:35 UTC — 836 active postings._
 | Oshkosh Delivery | MECHANICAL ENGINEER INTERN | Oshkosh, WI | [Apply](https://www.linkedin.com/jobs/view/4501838849) | 2026-12-15 |
 | Micron Technology | ATE Test Engineer Intern - DRAM | Boise, ID | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137) | 2026-12-15 |
 | Kratos Defense and Security Solutions | Engineering Intern - Space & Propulsion Systems | Birmingham, AL | [Apply](https://www.linkedin.com/jobs/view/4486420274) | 2026-12-15 |
+| General Dynamics Mission Systems | Mechanical Engineer - Intern | Scottsdale, AZ | [Apply](https://www.linkedin.com/jobs/view/4501418826) | 2026-12-15 |
 | Delek US | Mechanical Engineer Intern | Tyler, TX | [Apply](https://www.linkedin.com/jobs/view/4481822195) | 2026-12-15 |
 | Bright Machines | Robotics Engineer Intern | Burlingame, CA | [Apply](https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9/apply) | 2026-12-15 |
 | Bright Machines | Robotics Engineering Intern | Burlingame, CA | [Apply](https://www.linkedin.com/jobs/view/4501848707) | 2026-12-15 |
@@ -113,6 +133,7 @@ _Last updated: 2026-12-24 09:35 UTC — 836 active postings._
 | General Dynamics Mission Systems | Manufacturing Engineering Intern | Scottsdale, AZ | [Apply](https://www.linkedin.com/jobs/view/4496934736) | 2026-12-02 |
 | Emerson Electric | Digital Hardware Engineer Intern | Austin, TX | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) | 2026-12-02 |
 | Clean Harbors | Mechanical Engineering Intern Industrial Services \| Summer 2027 | Canal Fulton, OH | [Apply](https://www.linkedin.com/jobs/view/4489925486) | 2026-12-02 |
+| AV | Mechanical Engineering Intern -Titan | San Diego, CA | [Apply](https://www.linkedin.com/jobs/view/4497859554) | 2026-12-02 |
 | Tesla | Manufacturing Test Engineering Intern | Houston, TX; Fremont, CA; Reno, NV | [Apply](https://www.tesla.com/careers/search/job/291709) | 2026-12-01 |
 | Sanofi | Manufacturing Science and Technology Intern | Swiftwater, PA | [Apply](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1) | 2026-12-01 |
 | NCR Atleos | Robotics & Automation Intern | Dundee, UK | [Apply](https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213) | 2026-12-01 |
