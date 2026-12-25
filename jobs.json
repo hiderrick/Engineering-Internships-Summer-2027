@@ -1,5 +1,103 @@
 [
  {
+  "id": "simplify:500544a0-5e40-4c78-9e28-20241ad2b556",
+  "source": "simplify",
+  "company": "Stellantis",
+  "title": "Product Design Office \u2013 AI Design Intern - PDO",
+  "location": "Auburn Hills, MI",
+  "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206",
+  "date_posted": "2026-12-25",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-25"
+ },
+ {
+  "id": "simplify:127c3479-03b7-43a6-93cf-e6a2e79ae1a0",
+  "source": "simplify",
+  "company": "Siemens",
+  "title": "Cross-Domain Manufacturing Systems Engineering Intern - T&I",
+  "location": "Detroit, MI; Wilsonville, OR",
+  "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/519896",
+  "date_posted": "2026-12-25",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-25"
+ },
+ {
+  "id": "simplify:7ea3bd3f-fd42-4f03-8d4c-9e675231b4b7",
+  "source": "simplify",
+  "company": "Siemens",
+  "title": "Scientific ML for Fluid Dynamics Simulations Intern",
+  "location": "Remote in USA; Princeton, NJ",
+  "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531764",
+  "date_posted": "2026-12-25",
+  "term": "N/A",
+  "first_seen": "2026-12-25"
+ },
+ {
+  "id": "simplify:1ed6161a-ae2a-4f12-91a3-9861c97e8349",
+  "source": "simplify",
+  "company": "Siemens",
+  "title": "System Simulation and AI-driven Design Engineer Intern",
+  "location": "Remote in USA; Princeton, NJ",
+  "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531763",
+  "date_posted": "2026-12-25",
+  "term": "N/A",
+  "first_seen": "2026-12-25"
+ },
+ {
+  "id": "simplify:0042203d-2722-4f5c-a90d-d69dc0d9f3e8",
+  "source": "simplify",
+  "company": "Oceaneering",
+  "title": "C++ Robotics Algorithm Developer Intern",
+  "location": "Austin, TX",
+  "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713",
+  "date_posted": "2026-12-25",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-25"
+ },
+ {
+  "id": "simplify:2ad3a6cb-0d1c-41b6-b3ae-bc790525f2ca",
+  "source": "simplify",
+  "company": "Lockheed Martin",
+  "title": "Systems Engineer Intern - Integration & Test, RMS Core",
+  "location": "Moorestown, NJ",
+  "url": "https://lockheedmartin.eightfold.ai/careers/job/996478257452",
+  "date_posted": "2026-12-25",
+  "term": "N/A",
+  "first_seen": "2026-12-25"
+ },
+ {
+  "id": "simplify:2f2931fd-7994-4761-9130-2bd2b5c8d110",
+  "source": "simplify",
+  "company": "IBM",
+  "title": "Quantum Hardware Test Engineer Intern",
+  "location": "Poughkeepsie, NY",
+  "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130",
+  "date_posted": "2026-12-25",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-25"
+ },
+ {
+  "id": "simplify:8d53233e-c374-4879-8917-9514515bafb8",
+  "source": "simplify",
+  "company": "Autodesk",
+  "title": "Product Management Intern - Manufacturing",
+  "location": "Toronto, ON, Canada",
+  "url": "https://autodesk.eightfold.ai/careers/job/1443154162149",
+  "date_posted": "2026-12-25",
+  "term": "Winter 2027",
+  "first_seen": "2026-12-25"
+ },
+ {
+  "id": "linkedin:4505233805",
+  "source": "linkedin",
+  "company": "Anyware Robotics",
+  "title": "Mechatronic Intern (2027 Spring)",
+  "location": "Fremont, CA",
+  "url": "https://www.linkedin.com/jobs/view/4505233805",
+  "date_posted": "2026-12-25",
+  "first_seen": "2026-12-25"
+ },
+ {
   "id": "linkedin:4506319985",
   "source": "linkedin",
   "company": "AAF International - Power & Industrial Group",
@@ -59,6 +157,17 @@
   "url": "https://www.linkedin.com/jobs/view/4506197219",
   "date_posted": "2026-12-24",
   "first_seen": "2026-12-24"
+ },
+ {
+  "id": "simplify:41fb6e07-a2c6-4362-aa3a-ebd585b667c9",
+  "source": "simplify",
+  "company": "Takeda",
+  "title": "Manufacturing Science AI/ML Intern",
+  "location": "Round Lake, IL",
+  "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740",
+  "date_posted": "2026-12-23",
+  "term": "Summer 2027",
+  "first_seen": "2026-12-25"
  },
  {
   "id": "linkedin:4503845117",

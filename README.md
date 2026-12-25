@@ -3,16 +3,26 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-25 09:38 UTC — 859 active postings, 2 new this run._
+_Last updated: 2026-12-25 20:18 UTC — 869 active postings, 10 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| Stellantis | Product Design Office – AI Design Intern - PDO | Auburn Hills, MI | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206) | 2026-12-25 |
+| Siemens | Cross-Domain Manufacturing Systems Engineering Intern - T&I | Detroit, MI; Wilsonville, OR | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/519896) | 2026-12-25 |
+| Siemens | Scientific ML for Fluid Dynamics Simulations Intern | Remote in USA; Princeton, NJ | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) | 2026-12-25 |
+| Siemens | System Simulation and AI-driven Design Engineer Intern | Remote in USA; Princeton, NJ | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531763) | 2026-12-25 |
+| Oceaneering | C++ Robotics Algorithm Developer Intern | Austin, TX | [Apply](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713) | 2026-12-25 |
+| Lockheed Martin | Systems Engineer Intern - Integration & Test, RMS Core | Moorestown, NJ | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478257452) | 2026-12-25 |
+| IBM | Quantum Hardware Test Engineer Intern | Poughkeepsie, NY | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130) | 2026-12-25 |
+| Autodesk | Product Management Intern - Manufacturing | Toronto, ON, Canada | [Apply](https://autodesk.eightfold.ai/careers/job/1443154162149) | 2026-12-25 |
+| Anyware Robotics | Mechatronic Intern (2027 Spring) | Fremont, CA | [Apply](https://www.linkedin.com/jobs/view/4505233805) | 2026-12-25 |
 | AAF International - Power & Industrial Group | Manufacturing Engineering Intern - Bartow, Florida | Bartow, FL | [Apply](https://www.linkedin.com/jobs/view/4506319985) | 2026-12-25 |
 | Parker Hannifin | Manufacturing Engineering Intern | Hauppauge, NY | [Apply](https://www.linkedin.com/jobs/view/4506118870) | 2026-12-24 |
 | Microsoft | Research Intern - Robotics and Control | Cambridge, UK | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557158988) | 2026-12-24 |
 | Lockheed Martin | Systems Engineer Intern | Sunnyvale, CA | [Apply](https://www.linkedin.com/jobs/view/4504209924) | 2026-12-24 |
 | Analog Devices | Analog Design Engineer Intern | Chandler, AZ | [Apply](https://www.linkedin.com/jobs/view/4503878832) | 2026-12-24 |
 | AAF International - Power & Industrial Group | Manufacturing Engineer INTERN - Fayetteville, Arkansas | Fayetteville, AR | [Apply](https://www.linkedin.com/jobs/view/4506197219) | 2026-12-24 |
+| Takeda | Manufacturing Science AI/ML Intern | Round Lake, IL | [Apply](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740) | 2026-12-23 |
 | Rocketdyne | Manufacturing Engineering Intern (Summer 2027) | Redmond, WA | [Apply](https://www.linkedin.com/jobs/view/4503845117) | 2026-12-23 |
 | KLA | Mechanical Engineering Intern | Milpitas, CA | [Apply](https://www.linkedin.com/jobs/view/4503565780) | 2026-12-23 |
 | JOST International | Mechatronics Engineering Intern MI | Grand Haven, MI | [Apply](https://www.linkedin.com/jobs/view/4504932441) | 2026-12-23 |
