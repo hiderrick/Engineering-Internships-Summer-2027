@@ -3,10 +3,11 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-24 20:21 UTC — 857 active postings, 21 new this run._
+_Last updated: 2026-12-25 09:38 UTC — 859 active postings, 2 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| AAF International - Power & Industrial Group | Manufacturing Engineering Intern - Bartow, Florida | Bartow, FL | [Apply](https://www.linkedin.com/jobs/view/4506319985) | 2026-12-25 |
 | Parker Hannifin | Manufacturing Engineering Intern | Hauppauge, NY | [Apply](https://www.linkedin.com/jobs/view/4506118870) | 2026-12-24 |
 | Microsoft | Research Intern - Robotics and Control | Cambridge, UK | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557158988) | 2026-12-24 |
 | Lockheed Martin | Systems Engineer Intern | Sunnyvale, CA | [Apply](https://www.linkedin.com/jobs/view/4504209924) | 2026-12-24 |
@@ -84,6 +85,7 @@ _Last updated: 2026-12-24 20:21 UTC — 857 active postings, 21 new this run._
 | Intuitive Machines | Avionics Engineer – EE Design Engineer Intern | Houston, TX | [Apply](https://www.linkedin.com/jobs/view/4499640144) | 2026-12-10 |
 | General Dynamics Mission Systems | Systems Engineer Intern | Dedham, MA | [Apply](https://careers-gdms.icims.com/jobs/89953/job?mobile=true&needsRedirect=false) | 2026-12-10 |
 | Firefly Aerospace | Internship - Propulsion Engineering - Spring 2027 | Cedar Park, TX | [Apply](https://www.linkedin.com/jobs/view/4498341356) | 2026-12-10 |
+| Firefly Aerospace | Internship - Propulsion Engineering - Spring 2027 | Briggs, TX | [Apply](https://www.linkedin.com/jobs/view/4498333709) | 2026-12-10 |
 | Contoro Robotics | Robotics Engineer Intern, Mechanical | Austin, TX | [Apply](https://www.linkedin.com/jobs/view/4501040904) | 2026-12-10 |
 | Booz Allen | Systems Engineer Intern | Fort Walton Beach, FL | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053) | 2026-12-10 |
 | Adobe | Design Engineer Intern | SF; San Jose, CA | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) | 2026-12-10 |
