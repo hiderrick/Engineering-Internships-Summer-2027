@@ -3,10 +3,27 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-26 09:11 UTC — 869 active postings._
+_Last updated: 2026-12-26 19:11 UTC — 886 active postings, 17 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| Trench Group | AI & Robotics Intern | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) | 2026-12-26 |
+| Teradyne | Mixed-Signal and Analog Circuit Design Engineer Intern | Agoura Hills, CA | [Apply](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600/?ats=successfactors) | 2026-12-26 |
+| Teradyne | Test Engineer Co-op | North Reading, MA | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300/?ats=successfactors) | 2026-12-26 |
+| SPX Technologies | Hardware / Systems Engineer Intern | Fremont, CA | [Apply](https://careers.spx.com/job/Fremont-Intern,-Hardware-Systems-Engineer-Cali-94538/1455503300/?ats=successfactors) | 2026-12-26 |
+| Mitsubishi Electric Research Laboratories | Robotic Manipulation and Control of Deformable Objects Intern | Cambridge, MA | [Apply](https://merl.clearcompany.com/careers/jobs/3a2b21a9-a921-0ff4-8473-3c4eac1615d4/apply) | 2026-12-26 |
+| Mitsubishi Electric Research Laboratories | Data-Driven Estimation and Control for Spatiotemporal Dynamics Intern | Cambridge, MA | [Apply](https://merl.clearcompany.com/careers/jobs/8ee0515f-30c3-2dc9-a26e-72e6966451e5/apply) | 2026-12-26 |
+| Mitsubishi Electric Research Laboratories | Research Intern - AI-Aided Fluid Modeling and Engineering Design | Cambridge, MA | [Apply](https://merl.clearcompany.com/careers/jobs/a2ed2f14-0568-977d-c95c-24fbd4c8b348/apply) | 2026-12-26 |
+| Mitsubishi Electric Research Laboratories | Robotic Disassembly Intern - Robotic Disassembly | Cambridge, MA | [Apply](https://merl.clearcompany.com/careers/jobs/bff24001-5489-2b5f-fff3-87abfad75207/apply) | 2026-12-26 |
+| Mitsubishi Electric Research Laboratories | Robotic Disassembly Intern | Cambridge, MA | [Apply](https://merl.clearcompany.com/careers/jobs/fbb68320-9404-02cb-bbfd-1179523e2346/apply) | 2026-12-26 |
+| Mitsubishi Electric Research Laboratories | Vision-Language-Action Policies for Real-World Robotic Manipulation Intern | Cambridge, MA | [Apply](https://merl.clearcompany.com/careers/jobs/48928e43-df96-6099-1f1d-18ef820a8e0a/apply) | 2026-12-26 |
+| Mitsubishi Electric Research Laboratories | Embodied AI & Humanoid Robotics Intern | Cambridge, MA | [Apply](https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply) | 2026-12-26 |
+| MACOM | Hardware Engineer Intern | Newport Beach, CA | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3787/application?c=macomtech) | 2026-12-26 |
+| MACOM | Digital Circuit Design Engineer Intern | Newport Beach, CA | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3699/application?c=macomtech) | 2026-12-26 |
+| MACOM | Design Engineer Intern | Newport Beach, CA | [Apply](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3701/application?c=macomtech) | 2026-12-26 |
+| Landis+Gyr | General Engineering Lab and Test Engineer Co-op | Lafayette, IN | [Apply](https://careers.landisgyr.com/job/Lafayette-Co-op-General-Engineering-Lab-and-Test-Engineering-IN/1431112833/?ats=successfactors) | 2026-12-26 |
+| Landis+Gyr | Hardware Engineer Intern | Pequot Lakes, MN | [Apply](https://careers.landisgyr.com/job/Pequot-Lakes-Intern-Hardware-Engineering-MN/1467334333/?ats=successfactors) | 2026-12-26 |
+| Canadian National Railway | Market Analyst Automotive Intern | Canada | [Apply](https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors) | 2026-12-26 |
 | Stellantis | Product Design Office – AI Design Intern - PDO | Auburn Hills, MI | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206) | 2026-12-25 |
 | Siemens | Cross-Domain Manufacturing Systems Engineering Intern - T&I | Detroit, MI; Wilsonville, OR | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/519896) | 2026-12-25 |
 | Siemens | Scientific ML for Fluid Dynamics Simulations Intern | Remote in USA; Princeton, NJ | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) | 2026-12-25 |
