@@ -159,3 +159,4 @@
 2026-12-24 20:21 UTC | sources={'linkedin': 146, 'simplify': 21, 'ats': 11} | new=21 | total=857
 2026-12-25 09:38 UTC | sources={'linkedin': 143, 'simplify': 19, 'ats': 11} | new=2 | total=859
 2026-12-25 20:18 UTC | sources={'linkedin': 143, 'simplify': 27, 'ats': 11} | new=10 | total=869
+2026-12-26 09:11 UTC | sources={'linkedin': 'ERROR: GET failed after 3 attempts: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechanical+engineer+intern&location=United+States&f_TPR=r604800%22&start=10&f_E=1 (HTTP Error 429: Too Many Requests)', 'simplify': 25, 'ats': 11} | new=0 | total=869
