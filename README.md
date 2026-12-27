@@ -3,10 +3,11 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-27 09:35 UTC — 887 active postings, 1 new this run._
+_Last updated: 2026-12-27 19:16 UTC — 889 active postings, 2 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| AAF International - Power & Industrial Group | Manufacturing Engineering Intern - Bartow, Florida | Bartow, FL | [Apply](https://www.linkedin.com/jobs/view/4506650515) | 2026-12-27 |
 | Trench Group | AI & Robotics Intern | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) | 2026-12-26 |
 | Teradyne | Mixed-Signal and Analog Circuit Design Engineer Intern | Agoura Hills, CA | [Apply](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600/?ats=successfactors) | 2026-12-26 |
 | Teradyne | Test Engineer Co-op | North Reading, MA | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300/?ats=successfactors) | 2026-12-26 |
@@ -116,6 +117,7 @@ _Last updated: 2026-12-27 09:35 UTC — 887 active postings, 1 new this run._
 | Firefly Aerospace | Internship - Propulsion Engineering - Spring 2027 | Briggs, TX | [Apply](https://www.linkedin.com/jobs/view/4498333709) | 2026-12-10 |
 | Contoro Robotics | Robotics Engineer Intern, Mechanical | Austin, TX | [Apply](https://www.linkedin.com/jobs/view/4501040904) | 2026-12-10 |
 | Booz Allen | Systems Engineer Intern | Fort Walton Beach, FL | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Fort-Walton-Beach-FL/University---2027-Summer-Games-Systems-Engineer-Intern---Ft-Walton-Beach--FL_R0255053) | 2026-12-10 |
+| Advanced Energy | Intern - Mechanical Engineer - Spring 2027 | Fort Collins, CO | [Apply](https://www.linkedin.com/jobs/view/4499767595) | 2026-12-10 |
 | Adobe | Design Engineer Intern | SF; San Jose, CA | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) | 2026-12-10 |
 | Planet | Intern, Spacecraft Systems Engineering | San Francisco, CA | [Apply](https://www.linkedin.com/jobs/view/4500083557) | 2026-12-09 |
 | Danaher | Hardware Engineer Intern | Irvine, CA | [Apply](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Hardware-Engineer-Intern_R1322349) | 2026-12-09 |
