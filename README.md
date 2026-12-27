@@ -3,7 +3,7 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-26 19:11 UTC — 886 active postings, 17 new this run._
+_Last updated: 2026-12-27 09:35 UTC — 887 active postings, 1 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
@@ -24,6 +24,7 @@ _Last updated: 2026-12-26 19:11 UTC — 886 active postings, 17 new this run._
 | Landis+Gyr | General Engineering Lab and Test Engineer Co-op | Lafayette, IN | [Apply](https://careers.landisgyr.com/job/Lafayette-Co-op-General-Engineering-Lab-and-Test-Engineering-IN/1431112833/?ats=successfactors) | 2026-12-26 |
 | Landis+Gyr | Hardware Engineer Intern | Pequot Lakes, MN | [Apply](https://careers.landisgyr.com/job/Pequot-Lakes-Intern-Hardware-Engineering-MN/1467334333/?ats=successfactors) | 2026-12-26 |
 | Canadian National Railway | Market Analyst Automotive Intern | Canada | [Apply](https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors) | 2026-12-26 |
+| Brewer Science | Electro-Mechanical Systems Intern | Strafford, MO | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91) | 2026-12-26 |
 | Stellantis | Product Design Office – AI Design Intern - PDO | Auburn Hills, MI | [Apply](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206) | 2026-12-25 |
 | Siemens | Cross-Domain Manufacturing Systems Engineering Intern - T&I | Detroit, MI; Wilsonville, OR | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/519896) | 2026-12-25 |
 | Siemens | Scientific ML for Fluid Dynamics Simulations Intern | Remote in USA; Princeton, NJ | [Apply](https://siemens.avature.net/en_US/externaljobs/JobDetail/531764) | 2026-12-25 |
