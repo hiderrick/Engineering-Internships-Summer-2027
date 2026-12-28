@@ -3,10 +3,11 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-27 19:16 UTC — 889 active postings, 2 new this run._
+_Last updated: 2026-12-28 10:31 UTC — 891 active postings, 2 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| Lockheed Martin | Systems Engineer Intern | Sunnyvale, CA | [Apply](https://www.linkedin.com/jobs/view/4504774076) | 2026-12-28 |
 | AAF International - Power & Industrial Group | Manufacturing Engineering Intern - Bartow, Florida | Bartow, FL | [Apply](https://www.linkedin.com/jobs/view/4506650515) | 2026-12-27 |
 | Trench Group | AI & Robotics Intern | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) | 2026-12-26 |
 | Teradyne | Mixed-Signal and Analog Circuit Design Engineer Intern | Agoura Hills, CA | [Apply](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600/?ats=successfactors) | 2026-12-26 |
@@ -76,6 +77,7 @@ _Last updated: 2026-12-27 19:16 UTC — 889 active postings, 2 new this run._
 | Hitachi | Robotics Intern | Novi, MI | [Apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Robotics-Intern_R0156119) | 2026-12-17 |
 | Extant Aerospace | Test Engineer Intern | Melbourne, FL | [Apply](https://extantaero.bamboohr.com/careers/206/) | 2026-12-17 |
 | Analog Devices | RF Design Engineer Intern | Wilmington, MA | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1) | 2026-12-17 |
+| Amca | Intern, Mechanical Engineering | El Segundo, CA | [Apply](https://www.linkedin.com/jobs/view/4501636221) | 2026-12-17 |
 | AMETEK | Manufacturing Engineering Intern | Woodstock, NY | [Apply](https://www.linkedin.com/jobs/view/4503726630) | 2026-12-17 |
 | Toyota Research Institute | Robotics Intern - Interactive Robot Policy Learning | Cambridge, MA | [Apply](https://jobs.lever.co/tri/4a6abfed-56c9-49ea-9e06-27b0bdddd0ab/apply) | 2026-12-16 |
 | Sandisk | Summer 2027 Intern - Circuit Design Engineer | Folsom, CA | [Apply](https://www.linkedin.com/jobs/view/4477858996) | 2026-12-16 |

@@ -1,5 +1,15 @@
 [
  {
+  "id": "linkedin:4504774076",
+  "source": "linkedin",
+  "company": "Lockheed Martin",
+  "title": "Systems Engineer Intern",
+  "location": "Sunnyvale, CA",
+  "url": "https://www.linkedin.com/jobs/view/4504774076",
+  "date_posted": "2026-12-28",
+  "first_seen": "2026-12-28"
+ },
+ {
   "id": "linkedin:4506650515",
   "source": "linkedin",
   "company": "AAF International - Power & Industrial Group",
@@ -727,6 +737,16 @@
   "date_posted": "2026-12-17",
   "term": "Summer 2027",
   "first_seen": "2026-12-18"
+ },
+ {
+  "id": "linkedin:4501636221",
+  "source": "linkedin",
+  "company": "Amca",
+  "title": "Intern, Mechanical Engineering",
+  "location": "El Segundo, CA",
+  "url": "https://www.linkedin.com/jobs/view/4501636221",
+  "date_posted": "2026-12-17",
+  "first_seen": "2026-12-28"
  },
  {
   "id": "linkedin:4503726630",

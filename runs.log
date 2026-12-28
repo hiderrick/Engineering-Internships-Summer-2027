@@ -163,3 +163,4 @@
 2026-12-26 19:11 UTC | sources={'linkedin': 'ERROR: GET failed after 3 attempts: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=manufacturing+engineer+intern&location=United+States&f_TPR=r604800%22&start=10&f_E=1 (HTTP Error 429: Too Many Requests)', 'simplify': 42, 'ats': 11} | new=17 | total=886
 2026-12-27 09:35 UTC | sources={'linkedin': 'ERROR: GET failed after 3 attempts: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=mechatronics+intern&location=United+States&f_TPR=r604800%22&start=20&f_E=1 (HTTP Error 429: Too Many Requests)', 'simplify': 43, 'ats': 11} | new=1 | total=887
 2026-12-27 19:16 UTC | sources={'linkedin': 144, 'simplify': 43, 'ats': 11} | new=2 | total=889
+2026-12-28 10:31 UTC | sources={'linkedin': 142, 'simplify': 43, 'ats': 11} | new=2 | total=891
