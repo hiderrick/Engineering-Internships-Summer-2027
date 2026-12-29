@@ -3,10 +3,11 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-29 10:11 UTC — 891 active postings._
+_Last updated: 2026-12-29 21:38 UTC — 892 active postings, 1 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| GlobalFoundries | Design Engineer Intern - CPU IP Engineering | Santa Clara, CA | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1) | 2026-12-29 |
 | Lockheed Martin | Systems Engineer Intern | Sunnyvale, CA | [Apply](https://www.linkedin.com/jobs/view/4504774076) | 2026-12-28 |
 | AAF International - Power & Industrial Group | Manufacturing Engineering Intern - Bartow, Florida | Bartow, FL | [Apply](https://www.linkedin.com/jobs/view/4506650515) | 2026-12-27 |
 | Trench Group | AI & Robotics Intern | Scarborough, ON, Canada | [Apply](https://trench.csod.com/ux/ats/careersite/1/requisition/1722/application?c=trench) | 2026-12-26 |
