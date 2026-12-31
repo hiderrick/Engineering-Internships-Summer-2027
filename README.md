@@ -3,10 +3,12 @@
 Auto-updated twice daily. Mechanical engineering internships and closely
 related roles (robotics, manufacturing, aerospace, design/hardware, thermal, etc.).
 
-_Last updated: 2026-12-31 09:55 UTC — 892 active postings._
+_Last updated: 2026-12-31 21:07 UTC — 894 active postings, 2 new this run._
 
 | Company | Role | Location | Application | Date Posted |
 | ------- | ---- | -------- | ----------- | ----------- |
+| Teradyne | Design Engineer Co-op | North Reading, MA | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-Engineering-Co-Op-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1462022500/?ats=successfactors) | 2026-12-31 |
+| Boston Dynamics | Systems Test Engineer Co-op | Waltham, MA | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565) | 2026-12-31 |
 | GlobalFoundries | Design Engineer Intern - CPU IP Engineering | Santa Clara, CA | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1) | 2026-12-29 |
 | Lockheed Martin | Systems Engineer Intern | Sunnyvale, CA | [Apply](https://www.linkedin.com/jobs/view/4504774076) | 2026-12-28 |
 | AAF International - Power & Industrial Group | Manufacturing Engineering Intern - Bartow, Florida | Bartow, FL | [Apply](https://www.linkedin.com/jobs/view/4506650515) | 2026-12-27 |
